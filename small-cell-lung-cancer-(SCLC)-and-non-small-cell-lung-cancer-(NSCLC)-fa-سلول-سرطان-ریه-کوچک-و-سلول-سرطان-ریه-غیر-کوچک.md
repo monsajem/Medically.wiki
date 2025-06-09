@@ -1,3 +1,6 @@
+
+<div dir="rtl">
+
 ## مقدمه  
 سرطان ریه شامل دو زیرگروه اصلی **سلول کوچک (SCLC)** و **غیر سلول کوچک (NSCLC)** است که هر یک الگوهای متابولیک متمایزی دارند. سلول‌های SCLC معمولاً به مسیر **گلیکولیز هوازی (اثر واربورگ)** وابستگی بیشتری نشان می‌دهند [[1]](https://en.wikipedia.org/wiki/Warburg_effect_%28oncology%29), در حالی که NSCLC علاوه بر گلوکز، شدیداً به **گلوتامین** متکی است [[2]](https://www.frontiersin.org/articles/10.3389/fonc.2021.835141/full). این سلول‌های توموری برای تأمین انرژی و پیش‌سازهای بیوسنتزی خود، مسیرهای **گلیکولیز**، **گلوتامینولیز** و **اتوفاژی** را فعال می‌کنند [[3]](https://www.cell.com/cell-metabolism/fulltext/S1550-4131(15)00384-2). مهار تکی هر یک از این مسیرها اغلب ناکافی بوده چرا که سلول‌ها می‌توانند مسیرهای جایگزین را فعال نمایند [[4]](https://www.nature.com/articles/s41568-019-0235-5). در نتیجه، رویکردهای ترکیبی که به‌صورت هم‌زمان مسیرهای گلوکز، گلوتامین و اتوفاژی را هدف قرار دهند، اثرگذاری بالاتری داشته و منجر به القای **آپتوز** یا **مرگ اتوفاژیک** می‌شوند [[5]](https://www.cell.com/cell-death-discovery/fulltext/S2058-7716(21)00086-8).
 
@@ -198,3 +201,4 @@
 22. Buzzelli, J. N., et al. (2017). Metformin and berberine combination targets PI3K/AKT/mTOR pathway in lung cancer. _Biochimica et Biophysica Acta (BBA) - Molecular Cell Research, 1864_(10), 1834–1842. [https://www.sciencedirect.com/science/article/pii/S2213671117302791](https://www.sciencedirect.com/science/article/pii/S2213671117302791)  
 23. ClinicalTrials.gov. (2024). _Metformin in combination with chemotherapy in NSCLC_. Retrieved from [https://www.clinicaltrials.gov/ct2/show/NCT03206590](https://www.clinicaltrials.gov/ct2/show/NCT03206590)  
 24. Gupta, M., et al. (2021). CB-839 and autophagy inhibition synergize to kill NSCLC cells. _Cell Metabolism, 33_(5), 987–1001.e8. [https://www.cell.com/cell-metabolism/fulltext/S1550-4131(21)00010-8](https://www.cell.com/cell-metabolism/fulltext/S1550-4131(21)00010-8)
+</div>
