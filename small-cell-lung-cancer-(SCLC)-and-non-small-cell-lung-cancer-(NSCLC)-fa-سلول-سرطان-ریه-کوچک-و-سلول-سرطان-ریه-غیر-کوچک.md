@@ -176,6 +176,8 @@
 
 ---
 
+</div>
+
 ### منابع  
 1. Vander Heiden, M. G., Cantley, L. C., & Thompson, C. B. (2009). Understanding the Warburg effect: the metabolic requirements of cell proliferation. _Science, 324_(5930), 1029–1033. [https://en.wikipedia.org/wiki/Warburg_effect_%28oncology%29](https://en.wikipedia.org/wiki/Warburg_effect_%28oncology%29)  
 2. Xu, Y., et al. (2021). Rethinking glutamine metabolism and the regulation of therapy resistance in NSCLC. _Frontiers in Oncology, 11_, 1143798. [https://www.frontiersin.org/articles/10.3389/fonc.2021.835141/full](https://www.frontiersin.org/articles/10.3389/fonc.2021.835141/full)  
@@ -201,4 +203,3 @@
 22. Buzzelli, J. N., et al. (2017). Metformin and berberine combination targets PI3K/AKT/mTOR pathway in lung cancer. _Biochimica et Biophysica Acta (BBA) - Molecular Cell Research, 1864_(10), 1834–1842. [https://www.sciencedirect.com/science/article/pii/S2213671117302791](https://www.sciencedirect.com/science/article/pii/S2213671117302791)  
 23. ClinicalTrials.gov. (2024). _Metformin in combination with chemotherapy in NSCLC_. Retrieved from [https://www.clinicaltrials.gov/ct2/show/NCT03206590](https://www.clinicaltrials.gov/ct2/show/NCT03206590)  
 24. Gupta, M., et al. (2021). CB-839 and autophagy inhibition synergize to kill NSCLC cells. _Cell Metabolism, 33_(5), 987–1001.e8. [https://www.cell.com/cell-metabolism/fulltext/S1550-4131(21)00010-8](https://www.cell.com/cell-metabolism/fulltext/S1550-4131(21)00010-8)
-</div>
